@@ -1,6 +1,6 @@
 # Olá, eu sou Gilmar Druciak 👋
 
-**Engenheiro Frontend Sênior** especializado em **React** — transformando requisitos de negócio em interfaces rápidas, acessíveis e visualmente marcantes. Baseado no Brasil 🇧🇷.
+**Engenheiro Frontend ** especializado em **React** — transformando requisitos de negócio em interfaces rápidas, acessíveis e visualmente marcantes.
 
 ---
 
