@@ -1,6 +1,6 @@
 # Olá, eu sou Gilmar Druciak 👋
 
-**Engenheiro Frontend ** especializado em **React** — transformando requisitos de negócio em interfaces rápidas, acessíveis e visualmente marcantes.
+**Engenheiro Software ** especializado em **React** — transformando requisitos de negócio em interfaces rápidas, acessíveis e visualmente marcantes.
 
 ---
 
