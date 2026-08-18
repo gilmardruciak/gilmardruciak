@@ -20,7 +20,7 @@
 |---|---|
 | **KanbanFlow** | Kanban real com WIP limits, faixas de expedite e métricas de fluxo para times de alta performance |
 | **QualiCore** | Plataforma de gestão de qualidade com extração de dados por IA, relatórios PDF automáticos e multi-tenancy |
-| **Cerrebro** | Visualização 3D de um cérebro neural sobre chip de IA — Three.js + React Three Fiber, estética ciano/bloom |
+| **Cerebro** | Visualização 3D de um cérebro neural sobre chip de IA — Three.js + React Three Fiber, estética ciano/bloom |
 
 ## 📊 GitHub
 
